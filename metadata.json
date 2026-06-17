@@ -1,0 +1,6 @@
+{
+  "name": "大健康机构短剧获客定位诊断",
+  "description": "专业的医疗保健、大健康机构短剧获客与内容增长定位诊断测评系统。通过24道专业题目，评估您的获客战略准备度、受众契合度、专家IP潜力等，自动生成增长建议报告。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
